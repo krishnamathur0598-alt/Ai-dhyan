@@ -1,0 +1,16 @@
+
+{
+  "short_name": "Accountability Coach",
+  "name": "AI Accountability Coach",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "type": "image/svg+xml",
+      "sizes": "192x192 512x512"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#1a1a2e",
+  "background_color": "#0f0f1b"
+}

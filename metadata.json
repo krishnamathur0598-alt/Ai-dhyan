@@ -1,0 +1,7 @@
+{
+  "name": "Copy of AI Accountability Coach",
+  "description": "A daily voice call with a firm, results-oriented AI partner to ensure you complete your commitments, analyze failures, and build discipline.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
